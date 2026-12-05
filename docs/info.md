@@ -8,13 +8,17 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+Guess the 4-digit password, press the button to lock it in
+Correct guess will display an 'O'
+Wrong guess will cause the buzzer to buzz
 
 ## How to test
-
-Explain how to use your project
+Connect button to Clock input
+Connect #1 - #8 switch to Input 0 - 7
+Connect output 0 - 5 to 7-segment display input A - F
+Connect output 7 to buzzer
 
 ## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Button
+Buzzer
+7-segment display
